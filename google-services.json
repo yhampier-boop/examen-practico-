@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "619549962294",
+    "project_id": "activiadad-8",
+    "storage_bucket": "activiadad-8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619549962294:android:6bd48ab4037636fafda897",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzdfzHaMTT_9867jcInw8-SnTNLhgL7yE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
